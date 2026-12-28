@@ -45,10 +45,15 @@ When launched, the application displays a menu that allows users to select an op
 4. Delete a task.
 5. Exit the application.
 
-## Storage
+## Data Storage
 
-Tasks are stored in memory during program execution. They are not permanently saved, so they will be lost when the application closes.
+The application uses JSON-based file storage to preserve tasks between sessions.
 
+- Tasks are automatically loaded from `tasks.json` when the application starts.
+- Changes made to the task list are saved to the JSON file.
+- The `tasks.json` file is created automatically when tasks are first saved.
+
+This allows users to close and restart the application without losing their saved tasks.
 ## Author
 
 Onofan Prosper Ude
