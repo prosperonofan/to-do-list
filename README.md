@@ -45,6 +45,17 @@ When launched, the application displays a menu that allows users to select an op
 4. Delete a task.
 5. Exit the application.
 
+## Screenshots
+
+### Screenshot 1
+![To-Do List](screenshot/to-do-list.png)
+
+### Screenshot 2
+![To-Do List](screenshot/to-do-list-1.png)
+
+### Screenshot 3
+![To-Do List](screenshot/to-do-list-2.png)
+
 ## Data Storage
 
 The application uses JSON-based file storage to preserve tasks between sessions.
